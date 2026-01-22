@@ -1,0 +1,7 @@
+{
+  "name": "DocuMind Agent",
+  "description": "A professional tool for multi-document PDF analysis and cross-document synthesis using Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
